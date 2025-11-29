@@ -1,4 +1,3 @@
-# HLFFI User Guide
 
 **A step-by-step guide to embedding Haxe in your C/C++ application**
 
